@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="34" viewBox="0 0 224 34" role="img" aria-label="webotech.ye@gmail.com">
+  <defs>
+    <clipPath id="c-btn-email-light">
+      <rect x="0.5" y="0.5" width="223" height="33" rx="4"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#c-btn-email-light)">
+    <rect x="0" y="0" width="224" height="34" fill="#F5F6F5"/>
+    <rect x="0" y="0" width="4" height="34" fill="#B5D94A"/>
+  </g>
+  <rect x="0.5" y="0.5" width="223" height="33" rx="4" fill="none" stroke="#D0D4CE" stroke-width="1"/>
+  <text x="114.0" y="21.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17191D">webotech.ye@gmail.com</text>
+</svg>

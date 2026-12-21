@@ -1,27 +1,20 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-header-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-header-light.png">
-    <img alt="WEBO Technologies" src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-header-light.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-hero-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-hero-light.png">
+    <img alt="WEBO Technologies — Engineered for Security. Built for Trust." src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-hero-light.png" width="100%">
   </picture>
 </p>
 
-<h3 align="center">Engineered for Security. Built for Trust.</h3>
-
 <p align="center">
-  Cybersecurity-focused technology organization integrating defensive security operations, applied AI,<br>
-  security automation, secure-by-design software engineering, and hands-on technical training.
+  <a href="https://webotech.website"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-website-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-website-light.svg"><img alt="Website: webotech.website" src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-website-light.svg"></picture></a>&nbsp;
+  <a href="mailto:webotech.ye@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-email-light.svg"><img alt="Email: webotech.ye@gmail.com" src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-email-light.svg"></picture></a>&nbsp;
+  <a href="https://github.com/WEBO-Technologies/.github/blob/main/SECURITY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-security-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-security-light.svg"><img alt="Security Policy" src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-security-light.svg"></picture></a>&nbsp;
+  <a href="https://github.com/WEBO-Technologies/.github/blob/main/docs/REPOSITORY_STANDARDS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-standards-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-standards-light.svg"><img alt="Repository Standards" src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/btn-standards-light.svg"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://webotech.website"><img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/badge-website.svg" alt="Website: webotech.website"></a>&nbsp;
-  <a href="mailto:webotech.ye@gmail.com"><img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/badge-email.svg" alt="Email: webotech.ye@gmail.com"></a>&nbsp;
-  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/badge-location.svg" alt="Base: Sana'a, Yemen">&nbsp;
-  <a href="https://github.com/WEBO-Technologies/.github/blob/main/SECURITY.md"><img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/badge-security.svg" alt="Security: Responsible Disclosure"></a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider-v2.svg" alt="" width="100%">
 </p>
 
 ## Who We Are
@@ -37,12 +30,20 @@ Alongside commercial and institutional engagements, WEBO Technologies leads ongo
 > To safeguard enterprises and institutions through authorized cybersecurity services, AI-assisted detection and automation tooling, secure-by-design software, and applied security training — delivered with methodological rigor, strict confidentiality, and measurable operational impact.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider-v2.svg" alt="" width="100%">
 </p>
 
 ## Core Capabilities
 
 Our technical capabilities are structured across three integrated tiers, clearly distinguishing active operational services from planned roadmap expansions.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-tiers-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-tiers-light.png">
+    <img alt="WEBO Technologies Three-Tier Capabilities Architecture" src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-tiers-light.png" width="100%">
+  </picture>
+</p>
 
 ### 01 — Cybersecurity & Security Operations *(Core Specialization)*
 
@@ -74,7 +75,7 @@ Our technical capabilities are structured across three integrated tiers, clearly
 In addition to client and institutional delivery, WEBO Technologies develops internal operational security tooling across three core areas: **security threat management**, **suspicious URL and email detection**, and **network monitoring and packet analysis**.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider-v2.svg" alt="" width="100%">
 </p>
 
 ## Engineering Philosophy, Security & Trust
@@ -102,7 +103,7 @@ Strong technology begins with understanding the real problem — never by adding
 `Commercial Enterprises` · `Banks & Insurance Companies` · `Universities & Institutes` · `Government Entities` · `Training Institutions` · `Technical Communities`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider-v2.svg" alt="" width="100%">
 </p>
 
 ## Engineering Standards & Responsible Disclosure
@@ -115,7 +116,7 @@ Every repository published under **WEBO-Technologies** inherits our organization
 - **[Code of Conduct](https://github.com/WEBO-Technologies/.github/blob/main/CODE_OF_CONDUCT.md)** — Professional standards across all public and collaborative spaces.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider-v2.svg" alt="" width="100%">
 </p>
 
 ## Official Channels
@@ -129,8 +130,10 @@ Every repository published under **WEBO-Technologies** inherits our organization
 | **Facebook** | WEBO Technologies *(Official Page)* |
 | **Location** | Sana'a, Yemen |
 
----
-
 <p align="center">
-  <sub><strong>WEBO Technologies</strong> &mdash; Engineered for Security. Built for Trust.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-footer-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-footer-light.png">
+    <img alt="WEBO Technologies — Engineered for Security. Built for Trust." src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-footer-light.png" width="100%">
+  </picture>
 </p>
