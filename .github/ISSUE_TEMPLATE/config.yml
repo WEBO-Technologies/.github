@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a Security Vulnerability
+    url: https://github.com/WEBO-Technologies/.github/blob/main/SECURITY.md
+    about: Do not report security vulnerabilities in public issues. Follow our responsible disclosure policy.
+  - name: WEBO Technologies Official Website
+    url: https://webotech.website
+    about: Project inquiries, cybersecurity assessments, training workshops, and institutional contact.

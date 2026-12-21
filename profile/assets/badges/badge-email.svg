@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="234" height="26" viewBox="0 0 234 26" role="img" aria-label="EMAIL: webotech.ye@gmail.com">
+  <defs>
+    <clipPath id="clip-badge-email-svg">
+      <rect x="0.5" y="0.5" width="233" height="25" rx="3"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-badge-email-svg)">
+    <rect x="0" y="0" width="68" height="26" fill="#17191D"/>
+    <rect x="68" y="0" width="166" height="26" fill="#22252B"/>
+    <rect x="68" y="0" width="2" height="26" fill="#B5D94A"/>
+  </g>
+  <rect x="0.5" y="0.5" width="233" height="25" rx="3" fill="none" stroke="#2E323A" stroke-width="1"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle">
+    <text x="34.0" y="16.8" fill="#A7AAA2" font-weight="600" letter-spacing="0.6">EMAIL</text>
+    <text x="151.0" y="16.8" fill="#FFFFFF" font-weight="600">webotech.ye@gmail.com</text>
+  </g>
+</svg>

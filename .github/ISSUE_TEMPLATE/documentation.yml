@@ -1,0 +1,29 @@
+name: Documentation Improvement
+description: Report unclear, outdated, or missing technical documentation.
+title: "[Docs]: "
+labels: ["type:documentation", "status:triage"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Document Path or Section
+      description: File path, URL, or heading where the issue appears.
+      placeholder: e.g., README.md — Installation
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What Needs Improvement?
+      description: Describe what is missing, inaccurate, or unclear.
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Change
+      description: Optional proposed wording or structural fix.
+    validations:
+      required: false

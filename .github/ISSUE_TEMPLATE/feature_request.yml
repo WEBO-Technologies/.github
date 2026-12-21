@@ -1,0 +1,36 @@
+name: Feature Request
+description: Propose a new capability, workflow improvement, or architectural enhancement.
+title: "[Feature]: "
+labels: ["type:enhancement", "status:triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What operational or technical problem does this proposal solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the desired behavior, interface, or architectural approach.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Other approaches considered and why the proposed direction is preferred.
+    validations:
+      required: false
+
+  - type: textarea
+    id: security_impact
+    attributes:
+      label: Security & Privacy Considerations
+      description: Note any authentication, authorization, data handling, or attack-surface implications.
+    validations:
+      required: false
