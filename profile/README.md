@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/webo-header-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/webo-header-light.png">
-    <img alt="WEBO Technologies" src="./assets/webo-header-light.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-header-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-header-light.png">
+    <img alt="WEBO Technologies" src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/webo-header-light.png" width="100%">
   </picture>
 </p>
 
@@ -14,14 +14,14 @@
 </p>
 
 <p align="center">
-  <a href="https://webotech.website"><img src="./assets/badges/badge-website.svg" alt="Website: webotech.website"></a>&nbsp;
-  <a href="mailto:webotech.ye@gmail.com"><img src="./assets/badges/badge-email.svg" alt="Email: webotech.ye@gmail.com"></a>&nbsp;
-  <img src="./assets/badges/badge-location.svg" alt="Base: Sana'a, Yemen">&nbsp;
-  <a href="https://github.com/WEBO-Technologies/.github/blob/main/SECURITY.md"><img src="./assets/badges/badge-security.svg" alt="Security: Responsible Disclosure"></a>
+  <a href="https://webotech.website"><img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/badge-website.svg" alt="Website: webotech.website"></a>&nbsp;
+  <a href="mailto:webotech.ye@gmail.com"><img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/badge-email.svg" alt="Email: webotech.ye@gmail.com"></a>&nbsp;
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/badge-location.svg" alt="Base: Sana'a, Yemen">&nbsp;
+  <a href="https://github.com/WEBO-Technologies/.github/blob/main/SECURITY.md"><img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/badges/badge-security.svg" alt="Security: Responsible Disclosure"></a>
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
 </p>
 
 ## Who We Are
@@ -37,7 +37,7 @@ Alongside commercial and institutional engagements, WEBO Technologies leads ongo
 > To safeguard enterprises and institutions through authorized cybersecurity services, AI-assisted detection and automation tooling, secure-by-design software, and applied security training — delivered with methodological rigor, strict confidentiality, and measurable operational impact.
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
 </p>
 
 ## Core Capabilities
@@ -74,7 +74,7 @@ Our technical capabilities are structured across three integrated tiers, clearly
 In addition to client and institutional delivery, WEBO Technologies develops internal operational security tooling across three core areas: **security threat management**, **suspicious URL and email detection**, and **network monitoring and packet analysis**.
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
 </p>
 
 ## Engineering Philosophy, Security & Trust
@@ -102,7 +102,7 @@ Strong technology begins with understanding the real problem — never by adding
 `Commercial Enterprises` · `Banks & Insurance Companies` · `Universities & Institutes` · `Government Entities` · `Training Institutions` · `Technical Communities`
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
 </p>
 
 ## Engineering Standards & Responsible Disclosure
@@ -115,7 +115,7 @@ Every repository published under **WEBO-Technologies** inherits our organization
 - **[Code of Conduct](https://github.com/WEBO-Technologies/.github/blob/main/CODE_OF_CONDUCT.md)** — Professional standards across all public and collaborative spaces.
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/WEBO-Technologies/.github/main/profile/assets/divider.svg" alt="" width="100%">
 </p>
 
 ## Official Channels
